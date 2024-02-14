@@ -1,4 +1,4 @@
-|###integrantes|
+|integrantes|
 |--|
 |Laura Alfonso|
 |Omar Gaitán|
