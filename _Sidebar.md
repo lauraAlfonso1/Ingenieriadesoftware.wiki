@@ -5,6 +5,6 @@
 ---
 #### Análisis
 * [Requerimientos](https://github.com/lauraAlfonso1/Ingenieriadesoftware/wiki/Requerimientos)
-* [casos de uso]()
+* [casos de uso](https://github.com/lauraAlfonso1/Ingenieriadesoftware/wiki/Casos-de-uso)
 ---
 #### Diseño
