@@ -1,6 +1,7 @@
+
+
 modelo conceptual
-*
-*
+
 
 
 
