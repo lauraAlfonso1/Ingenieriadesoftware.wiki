@@ -4,7 +4,7 @@
 * [modelo conceptual](https://github.com/lauraAlfonso1/Ingenieriadesoftware/wiki/modelo-conceptual)
 ---
 #### Análisis
-* [Requerimientos]()
+* [Requerimientos](https://github.com/lauraAlfonso1/Ingenieriadesoftware/wiki/Requerimientos)
 * [casos de uso]()
 ---
 #### Diseño
