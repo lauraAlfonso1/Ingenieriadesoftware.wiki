@@ -1,5 +1,5 @@
 La empresa TecNicha es una empresa que se dedica a importar productos para vehículos y
-los vende a almacenes de la zona centro de la ciudad. Los productos se adquieren de varios
+los vende al por mayor a almacenes de la zona centro de la ciudad. Los productos se adquieren de varios
 proveedores.
 El listado de inventario de productos cuenta con partes del motor, amortiguación, sistema
 de frenos y accesorios.
