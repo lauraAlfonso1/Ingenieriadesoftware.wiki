@@ -1,6 +1,6 @@
 |Código|Descripción|Rol|Usuario Funcional|
 |--|--|--|--|
-|RQ-01|Gestión de Productos e Inventario.El sistema debe permitir a los usuarios, con el rol de vendedor, gestionar productos y mantener actualizado el inventario de la empresa TecNicha|x|Cliente|
-|RQ-02|Registro de Ventas y Actualización de Inventario.Los vendedores deben poder registrar las ventas de productos y mantener actualizado el inventario después de cada transacción.|X|Cliente|
-|RQ-03| Consulta de Productos y Listado de Disponibilidad.El sistema debe permitir a los vendedores realizar consultas sobre la disponibilidad de productos y buscar productos por código.|x|Cliente|
-|RQ-04|Comunicación con Proveedores.Los vendedores deben poder comunicarse con los proveedores a través del sistema para solicitar información sobre los productos disponibles.|X|Cliente
+|RQ-01|Gestión de Productos e Inventario. El sistema debe permitir a los usuarios, con el rol de vendedor, gestionar productos y mantener actualizado el inventario de la empresa TecNicha|X|Cliente|
+|RQ-02|Registro de Ventas y Actualización de Inventario. Los vendedores deben poder registrar las ventas de productos y mantener actualizado el inventario después de cada transacción.|X|Cliente|
+|RQ-03| Consulta de Productos y Listado de Disponibilidad. El sistema debe permitir a los vendedores realizar consultas sobre la disponibilidad de productos y buscar productos por código.|X|Cliente|
+|RQ-04|Comunicación con Proveedores. Los vendedores deben poder comunicarse con los proveedores a través del sistema para solicitar información sobre los productos disponibles.|X|Cliente
