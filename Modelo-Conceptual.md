@@ -1,0 +1,14 @@
+![Diagrama UML](https://github.com/lauraAlfonso1/Ingenieriadesoftware/assets/84410081/d50835dc-6688-4ab1-b301-3cfedbfaa195)
+
+|Concepto|Descripción|
+|--|--|
+|Proveedor|Representa la información del proveedor|
+|Motor|Representa las especificaciones del motor|
+|Sistemas de Frenos|Representa las características del sistema de frenado|
+|Amortiguador|Representa las especificaciones del amortiguador|
+|Accesorios|Representa la informacion del accesorio|
+|Proovedor-Motor|Relaciona el o motor(es) y sus especificaciones hacia el proveedor o proveedores|
+|Proovedor-Sistema de Frenos|Relaciona el o los sistemas de frenos y sus especificaciones hacia el proveedor o proveedores|
+|Proovedor-Amortiguador|Relaciona el amortiguador y sus especificaciones hacia el proveedor o proveedores|
+|Proovedor-Accesorios|Relaciona el o los accesorios y sus especificaciones hacia el proveedor o proveedores|
+
