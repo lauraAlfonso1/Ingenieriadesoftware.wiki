@@ -6,7 +6,7 @@
 |RQ-04|Consulta de Disponibilidad de Productos. El vendedor debe tener la capacidad de consultar una lista de productos disponibles en el inventario.|Vendedor|
 |RQ-05|Registro de Ventas. El vendedor debe poder registrar la venta de productos. El valor de la venta debe ser igual al costo del producto más un 20%. La venta debe descontar automáticamente los productos del inventario.|Vendedor|
 |RQ-06|Registro de Venta con Descuento. Si la compra es mayor a 10 productos, el sistema debe aplicar automáticamente un descuento del 25% al total de la venta.|Vendedor|
-|RQ-07|Registro de Ventas Mínimas. El sistema debe validar que cada venta realizada contenga al menos 3 productos.|Vendedor|
+|RQ-07|Registro de Ventas Mínimas. El sistema debe validar que cada venta realizada contenga al menos 3 productos con la información correspondiente.|Vendedor|
 |RQ-08|Consulta de Productos por Código. Los vendedores deben poder buscar productos específicos utilizando el código correspondiente.|Vendedor|
 |RQ-09|Registro de Nuevos Clientes. Se debe permitir a los vendedores registrar nuevos clientes en el sistema, incluyendo información como nombre, dirección y contacto.|Vendedor|
 |RQ-10|Comunicación con Proveedores. Los vendedores deben poder comunicarse con los proveedores a través del sistema para solicitar información sobre los productos disponibles.|Vendedor|
