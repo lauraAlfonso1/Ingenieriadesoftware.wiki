@@ -1,7 +1,7 @@
 |Código|Descripción|Rol|Usuario Funcional|
 |--|--|--|--|
 |RQ-01|Registro de Proveedores. El sistema debe permitir el registro de proveedores que suministran productos a la empresa TecNicha.|Administrador||
-|RQ-02|Registro de Productos. Se debe proporcionar una funcionalidad para agregar nuevos productos al inventario. Los productos deben tener asociado un proveedor registrado. Se deben incluir campos como costo, referencia, marca, modelo, descripción e imagen.|Vendedor||
+|RQ-02|Registro de Productos. Se debe proporcionar una funcionalidad para agregar nuevos productos al inventario. Los productos deben tener asociado un proveedor registrado. Se deben incluir campos como costo, referencia, marca, modelo y descripción.|Vendedor||
 |RQ-03| Actualización de Inventario. Los productos adicionados al inventario deben sumarse a los productos existentes.|Vendedor||
 |RQ-04|Consulta de Disponibilidad de Productos. El vendedor debe tener la capacidad de consultar una lista de productos disponibles en el inventario.|Vendedor|
 |RQ-05|Registro de Ventas. El vendedor debe poder registrar la venta de productos. El valor de la venta debe ser igual al costo del producto más un 20%. La venta debe descontar automáticamente los productos del inventario.|Vendedor|
