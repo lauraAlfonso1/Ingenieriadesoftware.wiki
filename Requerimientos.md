@@ -1,6 +1,17 @@
 |Código|Descripción|Rol|Usuario Funcional|
 |--|--|--|--|
-|RQ-01|Gestión de Productos e Inventario. El sistema debe permitir a los usuarios, con el rol de vendedor, gestionar productos y mantener actualizado el inventario de la empresa TecNicha|Vendedor||
-|RQ-02|Registro de Ventas y Actualización de Inventario. Los vendedores deben registrar las ventas de productos y se debe actualizar el inventario después de cada transacción.|Vendedor||
-|RQ-03| Consulta de Productos y Listado de Disponibilidad. El sistema debe permitir a los vendedores realizar consultas sobre la disponibilidad de productos y buscar productos por código.|Vendedor||
-|RQ-04|Comunicación con Proveedores. Los vendedores deben poder comunicarse con los proveedores a través del sistema para solicitar información sobre los productos disponibles.|Vendedor|
+|RQ-01|Registro de Proveedores. El sistema debe permitir el registro de proveedores que suministran productos a la empresa TecNicha.|Administrador||
+|RQ-02|Registro de Productos. Se debe proporcionar una funcionalidad para agregar nuevos productos al inventario. Los productos deben tener asociado un proveedor registrado. Se deben incluir campos como costo, referencia, marca, modelo, descripción e imagen.|Vendedor||
+|RQ-03| Actualización de Inventario. Los productos adicionados al inventario deben sumarse a los productos existentes.|Vendedor||
+|RQ-04|Consulta de Disponibilidad de Productos. El vendedor debe tener la capacidad de consultar una lista de productos disponibles en el inventario.|Vendedor|
+|RQ-05|Registro de Ventas. El vendedor debe poder registrar la venta de productos. El valor de la venta debe ser igual al costo del producto más un 20%. La venta debe descontar automáticamente los productos del inventario.|Vendedor|
+|RQ-06|Registro de Venta con Descuento. Si la compra es mayor a 10 productos, el sistema debe aplicar automáticamente un descuento del 25% al total de la venta.|Vendedor|
+|RQ-07|Registro de Ventas Mínimas. El sistema debe validar que cada venta realizada contenga al menos 3 productos.|Vendedor|
+|RQ-08|Consulta de Productos por Código. Los vendedores deben poder buscar productos específicos utilizando el código correspondiente.|Vendedor|
+|RQ-09|Registro de Nuevos Clientes. Se debe permitir a los vendedores registrar nuevos clientes en el sistema, incluyendo información como nombre, dirección y contacto.|Vendedor|
+|RQ-10|Comunicación con Proveedores. Los vendedores deben poder comunicarse con los proveedores a través del sistema para solicitar información sobre los productos disponibles.|Vendedor|
+|RQ-11|Consulta de Productos por Categoría. Los vendedores deben tener la capacidad de consultar productos según su categoría, como partes del motor, amortiguación, sistema de frenos y accesorios.|Vendedor|
+|RQ-12|Gestión de Clientes. Los vendedores deben poder mantener un registro de los clientes, incluyendo información como nombre, dirección y contacto.|Vendedor|
+
+
+
