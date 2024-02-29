@@ -9,7 +9,7 @@
 |RQ-07|Registro de Ventas Mínimas. El sistema debe validar que cada venta realizada contenga al menos 3 productos con la información correspondiente.|Vendedor|
 |RQ-08|Consulta de Productos por Código. Los vendedores deben poder buscar productos específicos utilizando el código correspondiente.|Vendedor|
 |RQ-09|Registro de Nuevos Clientes. Se debe permitir a los vendedores registrar nuevos clientes en el sistema, incluyendo información como nombre, dirección y contacto.|Vendedor|
-|RQ-10|Comunicación con Proveedores. Los vendedores deben poder comunicarse con los proveedores a través del sistema para solicitar información sobre los productos disponibles.|Vendedor|
+|RQ-10|Comunicación con Proveedores. Los vendedores deben poder comunicarse con los proveedores a través del sistema a través de correo o WhatsApp para solicitar información sobre los productos disponibles.|Vendedor|
 |RQ-11|Consulta de Productos por Categoría. Los vendedores deben tener la capacidad de consultar productos según su categoría, como partes del motor, amortiguación, sistema de frenos y accesorios.|Vendedor|
 |RQ-12|Gestión de Clientes. Los vendedores deben poder mantener un registro de los clientes, incluyendo información como nombre, dirección y contacto.|Vendedor|
 
