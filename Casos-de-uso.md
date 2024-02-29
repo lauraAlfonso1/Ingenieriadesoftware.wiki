@@ -1,6 +1,6 @@
 | Código | Nombre corto | Prioridad |
 |--|--|--|
-|CU01(CU01)|Registrar los proveedores| |
+|[CU01](CU01)|Registrar los proveedores| |
 |CU02|Registrar un producto| |
 |CU03|Consultar disponibilidad de productos||
 |CU04|Registrar las ventas||
