@@ -12,3 +12,4 @@
 * [Diagrama de Clases](https://github.com/lauraAlfonso1/Ingenieriadesoftware/wiki/Diagrama-de-Clases)
 * [Diagrama de Secuencia](https://github.com/lauraAlfonso1/Ingenieriadesoftware/wiki/Diagrama-de-Secuencia)
 * [Diagrama de Entidad-Relacion](https://github.com/lauraAlfonso1/Ingenieriadesoftware/wiki/Diagrama-Entidad%E2%80%90Relacion)
+---
