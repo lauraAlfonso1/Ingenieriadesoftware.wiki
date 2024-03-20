@@ -1,3 +1,4 @@
 # Diagrama de Casos de usos
 
-![Diagrama de usos](https://github.com/lauraAlfonso1/Ingenieriadesoftware/assets/84410081/f71addf7-64b6-4ac8-8117-f1bda4db69cb)
+
+![Diagrama de usos 1](https://github.com/lauraAlfonso1/Ingenieriadesoftware/assets/84410081/054f2a6a-c7b2-4335-9db8-9a1466677865)
