@@ -11,6 +11,9 @@
 |RQ-09|Comunicación con Proveedores. Los vendedores deben poder comunicarse con los proveedores a través del sistema a través de correo o WhatsApp para solicitar información sobre los productos disponibles.|Vendedor|
 |RQ-10|Consulta de Productos por Categoría. Los vendedores deben tener la capacidad de consultar productos según su categoría, como partes del motor, amortiguación, sistema de frenos y accesorios.|Vendedor|
 |RQ-11|Modificar Clientes. Los vendedores deben poder mantener un registro de los clientes, incluyendo información como NIT,nombre, dirección y contacto.|Vendedor|
+---
+# Acta de Requerimientos Funcionales
+[Carta de consentimiento sobre los requerimientos funcionales.pdf](https://github.com/lauraAlfonso1/Ingenieriadesoftware/files/14711528/Carta.de.consentimiento.sobre.los.requerimientos.funcionales.pdf)
 
 
 
