@@ -1,3 +1,5 @@
 Diagrama entidad relacion
 
-![image](https://github.com/lauraAlfonso1/Ingenieriadesoftware/assets/128757299/ccb52ae3-afc9-4ff9-b9a8-d0405310e22b)
+
+![image](https://github.com/lauraAlfonso1/Ingenieriadesoftware/assets/128757299/e19b47f7-9817-4c2d-ab2d-dc0d99b7fa52)
+
