@@ -1,2 +1,3 @@
 
-![Diagramas](https://github.com/lauraAlfonso1/Ingenieriadesoftware/assets/84410081/d3705fe5-688e-4a45-b806-434687904f2b)
+
+![Main](https://github.com/lauraAlfonso1/Ingenieriadesoftware/assets/84410081/ba5984b1-bad8-45dd-b9cf-9bbae99887ab)
