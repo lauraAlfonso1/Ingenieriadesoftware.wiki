@@ -7,8 +7,12 @@
 * [Requerimientos](https://github.com/lauraAlfonso1/Ingenieriadesoftware/wiki/Requerimientos)
 * [Casos de uso](https://github.com/lauraAlfonso1/Ingenieriadesoftware/wiki/Casos-de-uso)
 ---
+
 #### Diseño
 * [Flujo de trabajo](https://github.com/lauraAlfonso1/Ingenieriadesoftware/wiki/Flujo-de-trabajo)
+---
+#### Diagrama
+
 * [Diagrama de Caso de usos](https://github.com/lauraAlfonso1/Ingenieriadesoftware/wiki/Diagramas-de-casos-de-usos)
 * [Diagrama de Clases](https://github.com/lauraAlfonso1/Ingenieriadesoftware/wiki/Diagrama-de-Clases)
 * [Diagrama de Secuencia](https://github.com/lauraAlfonso1/Ingenieriadesoftware/wiki/Diagrama-de-Secuencia)
